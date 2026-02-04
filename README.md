@@ -1,51 +1,56 @@
-# minecraft
+# minecraft windows 7 edition
 
-this repository is a non-profit, community-driven recreation of minecraft, written entirely in c#.  
-the goal is simple and ambitious: achieve a 1:1 accurate replica of minecraft java edition 1.21.11, with maximum parity in mechanics, behavior, visuals, and world logic.
+this repository is a non-profit, community-driven recreation of minecraft, written entirely in c#, designed as a hybrid between bedrock and java editions.
 
-this project exists as a technical and educational effort. it is not affiliated with, endorsed by, or connected to mojang or microsoft in any way.
+the core objective is to faithfully replicate minecraft java edition 1.21.11 while using a bedrock-style architecture, with the added goal of running on windows 7 and newer systems. this project prioritizes parity, consistency, and long term compatibility over platform lock-in.
+
+this project is purely technical and educational. it is not affiliated with, endorsed by, or connected to mojang or microsoft in any way.
 
 ## vision
 
-minecraft has multiple editions that often drift apart in behavior, features, and version timing. this project aims to explore what minecraft could look like if parity and version consistency were the top priorities from day one.
+minecraft has fragmented over time into multiple editions with differing mechanics, update schedules, and behaviors. this project explores an alternative approach where one codebase delivers consistent behavior across platforms without sacrificing accuracy.
 
-think of it as a bedrock-style runtime, but designed with strict java parity in mind. same rules, same quirks, same edge cases, same feel.
+minecraft windows 7 edition aims to combine the strengths of both worlds:
+- the deterministic, parity-focused behavior of java edition
+- the structured, platform-friendly runtime style of bedrock edition
 
-if it works in java 1.21.11, it should work here the same way.
+the result is a unified experience that behaves like java, runs like bedrock, and remains accessible to older systems.
 
 ## goals
 
-- full gameplay parity with minecraft java edition 1.21.11  
-- deterministic and consistent behavior across platforms  
+- 1:1 gameplay parity with minecraft java edition 1.21.11  
+- hybrid bedrock + java architecture with strict behavioral accuracy  
+- support for windows 7 and newer operating systems  
 - accurate redstone, entity ai, world generation, and combat mechanics  
-- clear, readable c# codebase focused on correctness over shortcuts  
-- long term version tracking without feature drift  
+- deterministic and consistent behavior across all supported systems  
+- clean, maintainable c# code focused on correctness first  
+- long term version consistency without feature drift  
 
 ## non-goals
 
 - monetization of any kind  
-- original gameplay changes or balance tweaks  
-- proprietary assets redistribution  
-- competing with official minecraft releases  
+- original gameplay changes or balance modifications  
+- redistribution of proprietary assets  
+- replacing or competing with official minecraft releases  
 
-this is not a fork, mod, or clone with creative liberties. accuracy comes first.
+this is not a reimagining or reinterpretation. accuracy and parity come first.
 
 ## legal note
 
-this project does not include copyrighted minecraft assets. all textures, sounds, and other proprietary content must be provided by the user from their own legitimate copy of minecraft.
+this project does not ship with copyrighted minecraft assets. all textures, sounds, and other proprietary content must be supplied by the user from their own legitimate copy of minecraft.
 
-the project is intended for research, learning, and preservation of game behavior.
+this repository exists for research, learning, preservation, and technical exploration of game behavior.
 
 ## status
 
-this is an active work in progress. many systems may be incomplete, experimental, or temporarily inaccurate while parity work is ongoing. accuracy is prioritized over speed.
+this project is an active work in progress. many systems may be incomplete, experimental, or temporarily inaccurate as parity work continues. correctness is always prioritized over development speed.
 
 ## why c#
 
-c# offers a strong balance between performance, safety, tooling, and long term maintainability. it also allows this project to run across multiple platforms while keeping the codebase clean and approachable.
+c# provides a strong balance of performance, safety, tooling, and long term maintainability. it also enables broad platform support while keeping the codebase readable and approachable, which is critical for a parity-focused project.
 
 ## contributions
 
-contributions are welcome, especially in areas related to behavior verification, parity testing, documentation, and reverse engineering of edge cases.
+contributions are welcome, especially in areas such as behavior validation, parity testing, documentation, tooling, and investigation of edge cases between java and bedrock mechanics.
 
-if you care about minecraft behaving exactly like minecraft, this project is for you.
+if you care about minecraft behaving exactly like minecraft, even on older systems, this project is for you.
